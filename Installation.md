@@ -17,7 +17,7 @@ PermitRootLogin no
 
 # iptables configuration
 
-# install Fail2Ban
+# Install Fail2Ban
 'apt install fail2ban'
 
 
