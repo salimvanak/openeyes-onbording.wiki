@@ -8,6 +8,18 @@ Once installed, login as root and check all the packages are up to date with
 apt update
 apt upgrade
 ```
+# Configuring SSH server
+Edit the file /etc/sshd_config and set the following
+```
+X11Forwarding no
+PermitRootLogin no
+```
+
+# iptables configuration
+
+# install Fail2Ban
+'apt install fail2ban'
+
 
 # Installing Docker.
 As root `apt install docker.io`
