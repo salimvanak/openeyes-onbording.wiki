@@ -18,7 +18,7 @@ PermitRootLogin no
 # iptables configuration
 
 # Install Fail2Ban
-'apt install fail2ban'
+`apt install fail2ban`
 
 
 # Installing Docker.
