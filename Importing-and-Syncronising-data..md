@@ -23,6 +23,12 @@ We the following information will be needed in a processable format, for example
 1. Practice Code, Identifier for the GP practice
 1. Gp Code, Identifier for the GP.
 
+Existing patient notes should be converted to images or PDF files and stored as follows.
+* Each patient should have a sub-directory with their patient ID as the name of the directory.
+* a text file "HEADER.txt" containing the name, address, patient id and telephone number, for each patient in each directory.
+* Each not should be named as follows, yyyy-mm-dd-<SHORT-DESCRIPTION>.<EXT> 
+
+
 ## Appointment Data
 1. Patient Id
 1. Appointment Date, yyyy-mm-dd
