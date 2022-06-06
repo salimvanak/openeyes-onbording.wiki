@@ -1,4 +1,4 @@
-Welcome to the openeyes-on-bording wiki!
+Welcome to the openeyes-onbording wiki!
 
 Please get in touch with me if you find any of this information useful.  
 
